@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>극한 환경 기계공학 데이터베이스 - 전문 엔지니어링 플랫폼</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚙️</span>
+                <span class="logo-text">극한 환경 DB</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">홈</a></li>
+                <li><a href="#environments" class="nav-link">극한환경</a></li>
+                <li><a href="#parameters" class="nav-link">파라미터</a></li>
+                <li><a href="#failures" class="nav-link">실패사례</a></li>
+                <li><a href="#materials" class="nav-link">재료</a></li>
+                <li><a href="#contact" class="nav-link">문의</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-image-slider">
+                <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=1200&h=600&fit=crop" alt="우주 탐사" class="slider-image active">
+                <img src="https://images.unsplash.com/photo-1579033100900-bee381f41fb8?w=1200&h=600&fit=crop" alt="심해 연구" class="slider-image">
+                <img src="https://images.unsplash.com/photo-1537420327992-b6cc75b8d07d?w=1200&h=600&fit=crop" alt="광산 장비" class="slider-image">
+                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200&h=600&fit=crop" alt="극지 연구" class="slider-image">
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">극한 환경 기계공학<br>데이터베이스</h1>
+            <p class="hero-subtitle">고온 · 극저온 · 심해 · 우주 · 광산 · 부식 환경을 위한<br>특수 기계 설계 지식 플랫폼</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.querySelector('#parameters').scrollIntoView({behavior: 'smooth'})">데이터베이스 탐색</button>
+                <button class="btn btn-secondary" onclick="document.querySelector('#failures').scrollIntoView({behavior: 'smooth'})">사례 연구 보기</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- 극한 환경 소개 -->
+    <section id="environments" class="environments">
+        <div class="container">
+            <h2 class="section-title">극한 환경 분류</h2>
+            <p class="section-subtitle">극한 조건에서의 주요 위험 요소와 설계 요구사항</p>
+            
+            <div class="environments-grid">
+                <div class="env-card" data-environment="high-temp">
+                    <div class="env-icon">🔥</div>
+                    <h3>초고온 환경</h3>
+                    <p class="temperature">800°C ~ 1600°C</p>
+                    <p class="description">터빈, 보일러, 재입 대기 시스템에서 발생하는 극도의 고온 조건에서 재료의 강도 저하, 열응력, 산화 문제 해결</p>
+                    <ul class="requirements">
+                        <li>✓ 내열 합금 필수</li>
+                        <li>✓ 열응력 해석</li>
+                        <li>✓ 산화 방지 코팅</li>
+                    </ul>
+                </div>
+
+                <div class="env-card" data-environment="low-temp">
+                    <div class="env-icon">❄️</div>
+                    <h3>극저온 환경</h3>
+                    <p class="temperature">-100°C ~ -269°C</p>
+                    <p class="description">액화 천연가스, 극지 작업, 우주 시스템에서 재료 취성화, 윤활 실패, 밀봉재 경화 문제 처리</p>
+                    <ul class="requirements">
+                        <li>✓ 저온 강성 재료</li>
+                        <li>✓ 특수 윤활유</li>
+                        <li>✓ 밀봉 설계</li>
+                    </ul>
+                </div>
+
+                <div class="env-card" data-environment="corrosion">
+                    <div class="env-icon">⚡</div>
+                    <h3>강부식 환경</h3>
+                    <p class="temperature">pH 0~14, 염도 35000ppm</p>
+                    <p class="description">해양 플랜트, 화학 공정, 배터리 산업에서 금속의 전기화학적 부식, 갈바닉 부식, 공식 방지</p>
+                    <ul class="requirements">
+                        <li>✓ 내식성 합금</li>
+                        <li>✓ 코팅 시스템</li>
+                        <li>✓ 음극 방식</li>
+                    </ul>
+                </div>
+
+                <div class="env-card" data-environment="high-dust">
+                    <div class="env-icon">💨</div>
+                    <h3>고분진 환경</h3>
+                    <p class="temperature">입자 농도 1000mg/m³</p>
+                    <p class="description">광산, 시멘트 공장, 사막 작업에서 연마 마모, 흡입구 막힘, 베어링 손상, 밀봉 파손 발생</p>
+                    <ul class="requirements">
+                        <li>✓ 마모 방지 코팅</li>
+                        <li>✓ 방진 설계</li>
+                        <li>✓ 필터 시스템</li>
+                    </ul>
+                </div>
+
+                <div class="env-card" data-environment="deep-sea">
+                    <div class="env-icon">🌊</div>
+                    <h3>심해 환경</h3>
+                    <p class="temperature">압력 500~1100 MPa, -2°C</p>
+                    <p class="description">해양 시추, 해저 채광, 심해 탐사에서 극도의 수압, 저온, 부식의 복합 극한 조건 관리</p>
+                    <ul class="requirements">
+                        <li>✓ 고강도 재료</li>
+                        <li>✓ 밀폐 설계</li>
+                        <li>✓ 침식 제어</li>
+                    </ul>
+                </div>
+
+                <div class="env-card" data-environment="space">
+                    <div class="env-icon">🚀</div>
+                    <h3>우주 환경</h3>
+                    <p class="temperature">-150°C ~ 120°C, 진공</p>
+                    <p class="description">인공위성, 우주선, 화성 탐사에서 진공 환경의 윤활 실패, 아웃가싱, 우주 방사선, 극도의 온도 변화 대응</p>
+                    <ul class="requirements">
+                        <li>✓ 진공 윤활유</li>
+                        <li>✓ 방사선 대응</li>
+                        <li>✓ 극저온 설계</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 공정 조건 파라미터 매뉴얼 -->
+    <section id="parameters" class="parameters">
+        <div class="container">
+            <h2 class="section-title">공정 조건 파라미터 매뉴얼</h2>
+            <p class="section-subtitle">극한 환경별 실제 설계 파라미터 데이터</p>
+            
+            <div class="search-container">
+                <input type="text" id="parameterSearch" class="search-input" placeholder="환경명 또는 파라미터 검색...">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">모두</button>
+                    <button class="filter-btn" data-filter="high-temp">고온</button>
+                    <button class="filter-btn" data-filter="low-temp">저온</button>
+                    <button class="filter-btn" data-filter="high-pressure">고압</button>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="parameters-table">
+                    <thead>
+                        <tr>
+                            <th>환경 조건</th>
+                            <th>온도 범위</th>
+                            <th>압력 범위</th>
+                            <th>습도/염분</th>
+                            <th>진동 수준</th>
+                            <th>방사선</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="param-row" data-filter="high-temp">
+                            <td class="env-label">초고온 터빈</td>
+                            <td>900 ~ 1400°C</td>
+                            <td>1.5 ~ 3.0 MPa</td>
+                            <td>~5%</td>
+                            <td>2.5g</td>
+                            <td>미량</td>
+                        </tr>
+                        <tr class="param-row" data-filter="low-temp">
+                            <td class="env-label">극저온 LNG</td>
+                            <td>-162 ~ -120°C</td>
+                            <td>0.1 ~ 0.5 MPa</td>
+                            <td>~0%</td>
+                            <td>1.0g</td>
+                            <td>없음</td>
+                        </tr>
+                        <tr class="param-row" data-filter="high-pressure">
+                            <td class="env-label">심해 시추</td>
+                            <td>-2 ~ 5°C</td>
+                            <td>500 ~ 1100 MPa</td>
+                            <td>35000 ppm</td>
+                            <td>3.0g</td>
+                            <td>없음</td>
+                        </tr>
+                        <tr class="param-row" data-filter="high-temp">
+                            <td class="env-label">로켓 엔진</td>
+                            <td>850 ~ 3000°C</td>
+                            <td>5.0 ~ 20.0 MPa</td>
+                            <td>~0%</td>
+                            <td>5.0g</td>
+                            <td>우주선</td>
+                        </tr>
+                        <tr class="param-row" data-filter="high-pressure">
+                            <td class="env-label">해양 플랜트</td>
+                            <td>-5 ~ 40°C</td>
+                            <td>2.0 ~ 10.0 MPa</td>
+                            <td>35000 ppm</td>
+                            <td>2.0g</td>
+                            <td>없음</td>
+                        </tr>
+                        <tr class="param-row" data-filter="low-temp">
+                            <td class="env-label">극지 장비</td>
+                            <td>-60 ~ -40°C</td>
+                            <td>0.8 ~ 1.2 MPa</td>
+                            <td>15~30%</td>
+                            <td>1.5g</td>
+                            <td>미량</td>
+                        </tr>
+                        <tr class="param-row" data-filter="all">
+                            <td class="env-label">광산 굴착</td>
+                            <td>-20 ~ 50°C</td>
+                            <td>0.5 ~ 2.0 MPa</td>
+                            <td>20~60%</td>
+                            <td>3.5g</td>
+                            <td>없음</td>
+                        </tr>
+                        <tr class="param-row" data-filter="high-temp">
+                            <td class="env-label">화학 플랜트</td>
+                            <td>50 ~ 250°C</td>
+                            <td>2.0 ~ 8.0 MPa</td>
+                            <td>가변</td>
+                            <td>2.0g</td>
+                            <td>없음</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 실패 사례 복원 분석 -->
+    <section id="failures" class="failures">
+        <div class="container">
+            <h2 class="section-title">실패 사례 복원 분석</h2>
+            <p class="section-subtitle">엔지니어링 실패 사례로부터 배우는 설계 원칙</p>
+            
+            <div class="failures-grid">
+                <div class="failure-card" onclick="openFailureModal(this)">
+                    <div class="failure-header" style="background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);">
+                        <span class="failure-icon">🚀</span>
+                    </div>
+                    <h3>O-Ring 씰 파손</h3>
+                    <p class="failure-date">미국 우주항공국 · 챌린저호 사고</p>
+                    <p class="failure-description">극저온(-2°C)에서 O-ring의 탄성 저하로 가연성 가스 누출</p>
+                    <div class="failure-tags">
+                        <span class="tag">극저온</span>
+                        <span class="tag">밀봉 실패</span>
+                    </div>
+                    <div class="failure-details" style="display:none;">
+                        <h4>상황</h4>
+                        <p>1986년 1월 28일 발사 당시 온도가 -2°C까지 떨어지면서 O-ring의 재료가 극도로 경화되었습니다. 결과적으로 SRB(고체 로켓 부스터)에서 고온 가스가 누출되었고, 외부 탱크 연결부가 손상되어 궤도 진입 중 우주선이 파괴되었습니다.</p>
+                        <h4>해결방안</h4>
+                        <ul>
+                            <li>저온에서의 탄성 복원력이 우수한 불소 고무(Viton) 개선</li>
+                            <li>극저온 특성 평가 프로토콜 수립</li>
+                            <li>발사 조건 온도 최소 기준(12°C) 제정</li>
+                            <li>다중 밀봉 시스템 도입</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="failure-card" onclick="openFailureModal(this)">
+                    <div class="failure-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="failure-icon">🌊</span>
+                    </div>
+                    <h3>심해 장비 부식</h3>
+                    <p class="failure-date">엑손 발디즈호 유류 유출 후속 수거 작업</p>
+                    <p class="failure-description">해수의 염화물 및 미생물이 스테인리스강을 균일 부식</p>
+                    <div class="failure-tags">
+                        <span class="tag">강부식</span>
+                        <span class="tag">심해</span>
+                    </div>
+                    <div class="failure-details" style="display:none;">
+                        <h4>상황</h4>
+                        <p>수심 1500m의 심해에서 유수 회수 장비가 배치되었으나, 염화물에 의한 공식(pitting corrosion)이 발생하여 판재에 천공이 생겼습니다.</p>
+                        <h4>해결방안</h4>
+                        <ul>
+                            <li>이중 스테인리스강(Duplex) 사용으로 부식 저항성 향상</li>
+                            <li>질소 추가 합금화로 공식 저항 지수(PREN) 50 이상 확보</li>
+                            <li>음극 방식(Cathodic Protection) 전극 추가</li>
+                            <li>주기적 검사 프로토콜 도입</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="failure-card" onclick="openFailureModal(this)">
+                    <div class="failure-header" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="failure-icon">⛏️</span>
+                    </div>
+                    <h3>베어링 조기 마모</h3>
+                    <p class="failure-date">남아프리카 광산 · 채광 장비</p>
+                    <p class="failure-description">고분진 환경에서 윤활유 오염으로 베어링 마모 가속</p>
+                    <div class="failure-tags">
+                        <span class="tag">고분진</span>
+                        <span class="tag">마모</span>
+                    </div>
+                    <div class="failure-details" style="display:none;">
+                        <h4>상황</h4>
+                        <p>광산 굴착기의 메인 드라이브 베어링이 예상된 3년 수명보다 8개월 만에 손상되었습니다. 원인은 분진이 윤활유에 혼입되어 연마 작용을 일으킨 것이었습니다.</p>
+                        <h4>해결방안</h4>
+                        <ul>
+                            <li>고정밀 에어 필터 시스템 설치</li>
+                            <li>윤활유 순환 필터링 시스템 도입</li>
+                            <li>세라믹 코팅 베어링으로 마모 저항성 향상</li>
+                            <li>유압 밀봉 설계로 외부 분진 차단</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="failure-card" onclick="openFailureModal(this)">
+                    <div class="failure-header" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="failure-icon">🧊</span>
+                    </div>
+                    <h3>극지 장비 윤활 실패</h3>
+                    <p class="failure-date">남극 설지 기지 발전 장비</p>
+                    <p class="failure-description">극저온에서 일반 윤활유 점도 급증으로 엔진 정지</p>
+                    <div class="failure-tags">
+                        <span class="tag">극저온</span>
+                        <span class="tag">윤활</span>
+                    </div>
+                    <div class="failure-details" style="display:none;">
+                        <h4>상황</h4>
+                        <p>-40°C 이하의 남극 겨울철에 디젤 발전기의 기계식 윤활 시스템이 마비되었습니다. 일반 윤활유의 점도가 수백 배 증가하여 펌프가 회전하지 않았습니다.</p>
+                        <h4>해결방안</h4>
+                        <ul>
+                            <li>저점도 저온 윤활유(NLGI 등급 변경) 도입</li>
+                            <li>그래핀 첨가 나노 윤활유로 극저온 성능 개선</li>
+                            <li>히터 재킷을 통한 윤활유 사전 가온 시스템</li>
+                            <li>극저온 특화 밀봉재(PTFE) 적용</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="failure-card" onclick="openFailureModal(this)">
+                    <div class="failure-header" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="failure-icon">🔥</span>
+                    </div>
+                    <h3>고온 터빈 균열</h3>
+                    <p class="failure-date">발전소 증기 터빈 · 장시간 운영</p>
+                    <p class="failure-description">온도 사이클에 의한 열응력 누적으로 Inconel 블레이드 균열</p>
+                    <div class="failure-tags">
+                        <span class="tag">고온</span>
+                        <span class="tag">피로</span>
+                    </div>
+                    <div class="failure-details" style="display:none;">
+                        <h4>상황</h4>
+                        <p>1050°C에서 운영하는 가스 터빈의 로터 블레이드가 약 20,000시간 운영 후 근부에서 균열이 발생했습니다. 급격한 가동과 정지의 반복으로 인한 온도 사이클이 원인이었습니다.</p>
+                        <h4>해결방안</h4>
+                        <ul>
+                            <li>단결정 Inconel-X750 적용으로 열응력 저항성 향상</li>
+                            <li>열응력 저감 코팅(세라믹 단열 코팅) 도입</li>
+                            <li>가동-정지 절차 최적화로 온도 구배 완화</li>
+                            <li>초음파 검사를 통한 정기적 건강도 진단</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="failure-card" onclick="openFailureModal(this)">
+                    <div class="failure-header" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="failure-icon">⚗️</span>
+                    </div>
+                    <h3>화학 플랜트 펌프 파손</h3>
+                    <p class="failure-date">석유화학 공정 · 부식성 유체 처리</p>
+                    <p class="failure-description">황산 처리 중 강철 임펠러 삼공식(Crevice Corrosion)</p>
+                    <div class="failure-tags">
+                        <span class="tag">강부식</span>
+                        <span class="tag">화학</span>
+                    </div>
+                    <div class="failure-details" style="display:none;">
+                        <h4>상황</h4>
+                        <p>98% 황산을 처리하는 원심 펌프의 임펠러가 선택적 부식으로 홍(eye) 부분부터 관통되어 펌프 내 누수가 발생했습니다.</p>
+                        <h4>해결방안</h4>
+                        <ul>
+                            <li>Hastelloy C-276 임펠러로 교체</li>
+                            <li>라이너 재킷 내부에 PTFE 코팅 추가</li>
+                            <li>설계 변경으로 체류 영역(dead zone) 제거</li>
+                            <li>실리콘 카바이드 베어링 및 밀봉재 사용</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 모달 -->
+    <div id="failureModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeFailureModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- 특수 재료 선정 가이드 -->
+    <section id="materials" class="materials">
+        <div class="container">
+            <h2 class="section-title">특수 재료 선정 가이드</h2>
+            <p class="section-subtitle">극한 환경에 최적화된 고성능 재료 데이터</p>
+            
+            <div class="materials-grid">
+                <div class="material-card">
+                    <div class="material-header">
+                        <h3>Inconel 625</h3>
+                        <span class="material-category">Ni-Cr-Mo 초합금</span>
+                    </div>
+                    <p class="material-properties">
+                        <strong>온도 범위:</strong> -269°C ~ 1100°C<br>
+                        <strong>밀도:</strong> 8.44 g/cm³<br>
+                        <strong>인장강도:</strong> 950 MPa (상온)<br>
+                    </p>
+                    <div class="material-description">
+                        <h4>특징</h4>
+                        <p>뛰어난 고온 강도와 피로 저항성. 극저온에서도 우수한 인성을 유지합니다.</p>
+                        <h4>적용 분야</h4>
+                        <ul>
+                            <li>로켓 엔진 노즐</li>
+                            <li>가스 터빈 베인</li>
+                            <li>우주 열교환기</li>
+                            <li>해양 플랜트 주요 부품</li>
+                        </ul>
+                        <h4>장점</h4>
+                        <p>✓ 광범위 온도 범위 · ✓ 우수한 크리프 강도 · ✓ 좋은 가공성</p>
+                        <h4>단점</h4>
+                        <p>✗ 높은 비용 · ✗ 제한된 공급 · ✗ 어려운 용접</p>
+                    </div>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-header">
+                        <h3>Titanium Ti-6Al-4V</h3>
+                        <span class="material-category">Ti 합금</span>
+                    </div>
+                    <p class="material-properties">
+                        <strong>온도 범위:</strong> -100°C ~ 300°C<br>
+                        <strong>밀도:</strong> 4.43 g/cm³ (가벼움)<br>
+                        <strong>인장강도:</strong> 1160 MPa (상온)<br>
+                    </p>
+                    <div class="material-description">
+                        <h4>특징</h4>
+                        <p>가장 우수한 강도-중량비. 극저온에서도 탄성 잃지 않음.</p>
+                        <h4>적용 분야</h4>
+                        <ul>
+                            <li>항공기 구조재</li>
+                            <li>우주선 외부 패널</li>
+                            <li>해양 심해 프레임</li>
+                            <li>극지 차량 구조</li>
+                        </ul>
+                        <h4>장점</h4>
+                        <p>✓ 우수한 강도-중량비 · ✓ 생물 친화적 · ✓ 피로 저항성</p>
+                        <h4>단점</h4>
+                        <p>✗ 높은 비용 · ✗ 어려운 가공 · ✗ 300°C 이상 부적합</p>
+                    </div>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-header">
+                        <h3>Hastelloy C-276</h3>
+                        <span class="material-category">Ni-Mo-Cr 합금</span>
+                    </div>
+                    <p class="material-properties">
+                        <strong>온도 범위:</strong> -196°C ~ 900°C<br>
+                        <strong>밀도:</strong> 8.89 g/cm³<br>
+                        <strong>인장강도:</strong> 655 MPa (상온)<br>
+                    </p>
+                    <div class="material-description">
+                        <h4>특징</h4>
+                        <p>산, 염기 등 거의 모든 화학물질에 대한 뛰어난 부식 저항성.</p>
+                        <h4>적용 분야</h4>
+                        <ul>
+                            <li>화학 플랜트 펌프</li>
+                            <li>산성 폐수 처리 장비</li>
+                            <li>LNG 열교환기</li>
+                            <li>해양 플랜트 밸브</li>
+                        </ul>
+                        <h4>장점</h4>
+                        <p>✓ 탁월한 부식 저항성 · ✓ 광범위 화학 적응성 · ✓ 우수한 용접성</p>
+                        <h4>단점</h4>
+                        <p>✗ 높은 가격 · ✗ 낮은 강도 · ✗ 제한된 가용성</p>
+                    </div>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-header">
+                        <h3>Duplex Stainless Steel</h3>
+                        <span class="material-category">2205/2507</span>
+                    </div>
+                    <p class="material-properties">
+                        <strong>온도 범위:</strong> -50°C ~ 250°C<br>
+                        <strong>밀도:</strong> 7.8 g/cm³<br>
+                        <strong>인장강도:</strong> 620 MPa (상온)<br>
+                    </p>
+                    <div class="material-description">
+                        <h4>특징</h4>
+                        <p>오스테나이트와 페라이트의 2상 조직으로 강도와 부식 저항성 동시 확보.</p>
+                        <h4>적용 분야</h4>
+                        <ul>
+                            <li>해양 플랜트 구조</li>
+                            <li>해수 담수화 장비</li>
+                            <li>해저 파이프라인</li>
+                            <li>해양 펌프 임펠러</li>
+                        </ul>
+                        <h4>장점</h4>
+                        <p>✓ 높은 강도 · ✓ 좋은 부식 저항성 · ✓ 비용 효율적</p>
+                        <h4>단점</h4>
+                        <p>✗ 350°C 이상 취성화 · ✗ 용접 어려움 · ✗ 극저온 부적합</p>
+                    </div>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-header">
+                        <h3>Carbon Fiber Composite</h3>
+                        <span class="material-category">CFRP</span>
+                    </div>
+                    <p class="material-properties">
+                        <strong>온도 범위:</strong> -196°C ~ 150°C<br>
+                        <strong>밀도:</strong> 1.6 g/cm³ (매우 가벼움)<br>
+                        <strong>비강도:</strong> Inconel 대비 2배<br>
+                    </p>
+                    <div class="material-description">
+                        <h4>특징</h4>
+                        <p>최고의 강도-중량비. 극저온에서도 성능 유지, 부식 면역.</p>
+                        <h4>적용 분야</h4>
+                        <ul>
+                            <li>우주선 구조 부재</li>
+                            <li>항공기 동체</li>
+                            <li>극저온 LNG 용기</li>
+                            <li>경량 심해 구조체</li>
+                        </ul>
+                        <h4>장점</h4>
+                        <p>✓ 뛰어난 강도-중량비 · ✓ 부식 면역 · ✓ 진동 감쇠</p>
+                        <h4>단점</h4>
+                        <p>✗ 높은 비용 · ✗ 제한된 고온 사용 · ✗ 충격 민감</p>
+                    </div>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-header">
+                        <h3>Ceramic Coating</h3>
+                        <span class="material-category">YSZ, TBC</span>
+                    </div>
+                    <p class="material-properties">
+                        <strong>온도 범위:</strong> 50°C ~ 1200°C<br>
+                        <strong>열전도율:</strong> 0.08 W/m·K<br>
+                        <strong>열팽창:</strong> 매우 낮음<br>
+                    </p>
+                    <div class="material-description">
+                        <h4>특징</h4>
+                        <p>고온 기판을 극단적 열과 부식으로부터 보호하는 단열층.</p>
+                        <h4>적용 분야</h4>
+                        <ul>
+                            <li>가스 터빈 블레이드</li>
+                            <li>로켓 노즐</li>
+                            <li>극고온 용광로</li>
+                            <li>재입 대기 호스</li>
+                        </ul>
+                        <h4>장점</h4>
+                        <p>✓ 극단적 고온 보호 · ✓ 우수한 단열성 · ✓ 경량</p>
+                        <h4>단점</h4>
+                        <p>✗ 기판과 열팽창 불일치 · ✗ 박리 위험 · ✗ 높은 비용</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 윤활 및 밀봉 기술 -->
+    <section class="lubrication">
+        <div class="container">
+            <h2 class="section-title">극한 환경용 윤활 및 밀봉 기술</h2>
+            <p class="section-subtitle">극한 조건에서의 마찰 제어 및 밀폐 솔루션</p>
+            
+            <div class="lubrication-grid">
+                <div class="lube-card">
+                    <div class="lube-icon">🔴</div>
+                    <h3>고온 윤활</h3>
+                    <p class="lube-temp">800°C ~ 1200°C</p>
+                    <div class="lube-content">
+                        <h4>문제점</h4>
+                        <p>기존 윤활유 산화, 경화 및 분해로 윤활 불능</p>
+                        <h4>솔루션</h4>
+                        <ul>
+                            <li><strong>고온 윤활유</strong>: PAO, 폴리올에스터 기반</li>
+                            <li><strong>고온 그리스</strong>: Lithium Complex, PTFE 첨가</li>
+                            <li><strong>고체 윤활</strong>: MoS₂, 그래핀 코팅</li>
+                        </ul>
+                        <h4>적용 분야</h4>
+                        <p>터빈, 보일러, 고온 펌프, 가열로</p>
+                    </div>
+                </div>
+
+                <div class="lube-card">
+                    <div class="lube-icon">🔵</div>
+                    <h3>저온 윤활</h3>
+                    <p class="lube-temp">-196°C ~ -50°C</p>
+                    <div class="lube-content">
+                        <h4>문제점</h4>
+                        <p>점도 급증, 가동 불능 및 밀봉재 경화</p>
+                        <h4>솔루션</h4>
+                        <ul>
+                            <li><strong>저온 윤활유</strong>: 저응점 기유, VI개선제</li>
+                            <li><strong>극저온 그리스</strong>: 불소고무, PTFE 베이스</li>
+                            <li><strong>나노 윤활</strong>: 그래핀 첨가 극저온 오일</li>
+                        </ul>
+                        <h4>적용 분야</h4>
+                        <p>LNG 설비, 극지 장비, 우주 탐사, 극지 연구</p>
+                    </div>
+                </div>
+
+                <div class="lube-card">
+                    <div class="lube-icon">🟣</div>
+                    <h3>진공 환경 윤활</h3>
+                    <p class="lube-temp">진공 (< 1×10⁻⁶ Torr)</p>
+                    <div class="lube-content">
+                        <h4>문제점</h4>
+                        <p>저분자 윤활유 휘발, 진공 고착(Galling)</p>
+                        <h4>솔루션</h4>
+                        <ul>
+                            <li><strong>진공 윤활유</strong>: 극저휘발성 기유</li>
+                            <li><strong>고체 윤활</strong>: MoS₂, WS₂ 박막</li>
+                            <li><strong>자기 윤활</strong>: PTFE 코팅 표면</li>
+                        </ul>
+                        <h4>적용 분야</h4>
+                        <p>우주 위성, 우주선 기어, 진공 펌프, 입자 가속기</p>
+                    </div>
+                </div>
+
+                <div class="lube-card">
+                    <div class="lube-icon">🟢</div>
+                    <h3>심해 밀봉 기술</h3>
+                    <p class="lube-temp">500 ~ 1100 MPa 압력</p>
+                    <div class="lube-content">
+                        <h4>문제점</h4>
+                        <p>극도의 수압과 부식 환경에서 밀봉 파손</p>
+                        <h4>솔루션</h4>
+                        <ul>
+                            <li><strong>다중 밀봉</strong>: 백업 링, 보조 밀봉</li>
+                            <li><strong>고압 그리스</strong>: 리튐 복합 기반</li>
+                            <li><strong>내식 재료</strong>: 듀플렉스, 하스텔로이</li>
+                        </ul>
+                        <h4>적용 분야</h4>
+                        <p>해저 시추기, 심해 채광, 해양 플랜트, 심해 로봇</p>
+                    </div>
+                </div>
+
+                <div class="lube-card">
+                    <div class="lube-icon">🟠</div>
+                    <h3>방진 설계</h3>
+                    <p class="lube-temp">분진 입자 1000mg/m³</p>
+                    <div class="lube-content">
+                        <h4>문제점</h4>
+                        <p>마모 입자와 윤활유 오염으로 조기 마모</p>
+                        <h4>솔루션</h4>
+                        <ul>
+                            <li><strong>고효율 필터</strong>: 3μm 절대 필터</li>
+                            <li><strong>윤활유 순환</strong>: 원심분리식 정화</li>
+                            <li><strong>밀폐 베어링</strong>: 2RS 또는 2RZ 구조</li>
+                        </ul>
+                        <h4>적용 분야</h4>
+                        <p>광산 장비, 시멘트 공장, 사막 건설, 분진 작업환경</p>
+                    </div>
+                </div>
+
+                <div class="lube-card">
+                    <div class="lube-icon">🟡</div>
+                    <h3>내식성 씰링</h3>
+                    <p class="lube-temp">해수, 산, 염기 환경</p>
+                    <div class="lube-content">
+                        <h4>문제점</h4>
+                        <p>화학 침식으로 탄성체 경화 및 팽윤</p>
+                        <h4>솔루션</h4>
+                        <ul>
+                            <li><strong>내식 탄성체</strong>: PTFE, 불소고무(Viton)</li>
+                            <li><strong>이중 씰</strong>: 버퍼 공간에 불활성 유체</li>
+                            <li><strong>코팅 씰</strong>: 카본 코팅, 세라믹</li>
+                        </ul>
+                        <h4>적용 분야</h4>
+                        <p>해양 펌프, 화학 플랜트, 담수화 설비, 해항 장비</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 산업 장비 분해 분석 -->
+    <section class="equipment">
+        <div class="container">
+            <h2 class="section-title">산업 장비 분해 분석</h2>
+            <p class="section-subtitle">극한 환경용 주요 장비의 구조 및 설계 특징</p>
+            
+            <div class="equipment-grid">
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=500&h=350&fit=crop" alt="심해 시추 장비">
+                    </div>
+                    <div class="equipment-info">
+                        <h3>심해 시추 장비</h3>
+                        <p class="equipment-depth">작업 수심: 3,000m</p>
+                        <div class="equipment-components">
+                            <h4>주요 부품</h4>
+                            <ul>
+                                <li><strong>구조 재료</strong>: 고강도 스틸 (ASTM A105), 듀플렉스 스테인리스</li>
+                                <li><strong>동봉 밀봉</strong>: 트리플 밀봉 + 보조 밸브</li>
+                                <li><strong>베어링</strong>: 고압 유압 베어링</li>
+                                <li><strong>윤활</strong>: 고압 극저온 그리스</li>
+                                <li><strong>방식</strong>: 아연 희생 극, 음극 보호</li>
+                            </ul>
+                        </div>
+                        <div class="equipment-features">
+                            <span class="feature-tag">500~1100MPa 압력</span>
+                            <span class="feature-tag">-2°C 극저온</span>
+                            <span class="feature-tag">부식 제어</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="https://images.unsplash.com/photo-1581092162392-8c91e64b51b1?w=500&h=350&fit=crop" alt="로켓 엔진">
+                    </div>
+                    <div class="equipment-info">
+                        <h3>로켓 엔진 터보펌프</h3>
+                        <p class="equipment-depth">추력: 50~100 tonf</p>
+                        <div class="equipment-components">
+                            <h4>주요 부품</h4>
+                            <ul>
+                                <li><strong>임펠러</strong>: 단결정 Inconel-X750</li>
+                                <li><strong>하우징</strong>: 알루미늄 합금 (7075), 구리 합금</li>
+                                <li><strong>베어링</strong>: 볼 베어링 (극저온용)</li>
+                                <li><strong>윤활</strong>: 실리콘 또는 불소계 윤활유</li>
+                                <li><strong>밀봉</strong>: 쓰러스트 칼라 밀봉</li>
+                            </ul>
+                        </div>
+                        <div class="equipment-features">
+                            <span class="feature-tag">-253°C (LH₂ 냉각)</span>
+                            <span class="feature-tag">극저온 윤활</span>
+                            <span class="feature-tag">진공 환경</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="https://images.unsplash.com/photo-1556085798-24a2c2d4fb1a?w=500&h=350&fit=crop" alt="광산 굴착기">
+                    </div>
+                    <div class="equipment-info">
+                        <h3>광산 굴착기</h3>
+                        <p class="equipment-depth">굴착 용량: 50~100 ton</p>
+                        <div class="equipment-components">
+                            <h4>주요 부품</h4>
+                            <ul>
+                                <li><strong>보켓</strong>: 경질 주철(HB 500~600)</li>
+                                <li><strong>실린더</strong>: 크롬도금강</li>
+                                <li><strong>베어링</strong>: 세라믹 코팅 베어링</li>
+                                <li><strong>윤활</strong>: 고분진 환경용 워터-기반 유압유</li>
+                                <li><strong>필터</strong>: 초고효율 에어 필터 (0.5μm)</li>
+                            </ul>
+                        </div>
+                        <div class="equipment-features">
+                            <span class="feature-tag">고분진 방진</span>
+                            <span class="feature-tag">연마 마모 제어</span>
+                            <span class="feature-tag">필터링 시스템</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=500&h=350&fit=crop" alt="극지 작업 차량">
+                    </div>
+                    <div class="equipment-info">
+                        <h3>극지 작업 차량</h3>
+                        <p class="equipment-depth">작업 온도: -60°C 이하</p>
+                        <div class="equipment-components">
+                            <h4>주요 부품</h4>
+                            <ul>
+                                <li><strong>엔진</strong>: 극저온 시동용 히터 플러그</li>
+                                <li><strong>윤활유</strong>: SAE 0W 극저온 오일</li>
+                                <li><strong>냉각수</strong>: 알코올 혼합 부동액 (-70°C)</li>
+                                <li><strong>베어링</strong>: 불소 고무 밀봉 베어링</li>
+                                <li><strong>밀봉</strong>: PTFE 백업 링 포함 다중 밀봉</li>
+                            </ul>
+                        </div>
+                        <div class="equipment-features">
+                            <span class="feature-tag">극저온 윤활</span>
+                            <span class="feature-tag">-60°C 이하 운영</span>
+                            <span class="feature-tag">방한 설계</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="https://images.unsplash.com/photo-1581092162392-8c91e64b51b1?w=500&h=350&fit=crop" alt="해양 플랜트">
+                    </div>
+                    <div class="equipment-info">
+                        <h3>해양 플랜트 설비</h3>
+                        <p class="equipment-depth">구조 수심: 200~500m</p>
+                        <div class="equipment-components">
+                            <h4>주요 부품</h4>
+                            <ul>
+                                <li><strong>파이프라인</strong>: 듀플렉스 스테인리스 (2507)</li>
+                                <li><strong>밸브</strong>: 캐스팅강(A105) + 하스텔로이 트림</li>
+                                <li><strong>베어링</strong>: 폴리머 베어링(자윤활)</li>
+                                <li><strong>윤활</strong>: 생분해성 극해양용 그리스</li>
+                                <li><strong>방식</strong>: 알루미늄 희생 극, 인상 전위 보호</li>
+                            </ul>
+                        </div>
+                        <div class="equipment-features">
+                            <span class="feature-tag">염기 부식 제어</span>
+                            <span class="feature-tag">고압 유체 처리</span>
+                            <span class="feature-tag">생분해 환경</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="https://images.unsplash.com/photo-1556085798-24a2c2d4fb1a?w=500&h=350&fit=crop" alt="화학 플랜트">
+                    </div>
+                    <div class="equipment-info">
+                        <h3>화학 플랜트 펌프</h3>
+                        <p class="equipment-depth">처리 물질: 황산(98%)</p>
+                        <div class="equipment-components">
+                            <h4>주요 부품</h4>
+                            <ul>
+                                <li><strong>임펠러</strong>: Hastelloy C-276</li>
+                                <li><strong>케이싱</strong>: 주강 + PTFE 라이너</li>
+                                <li><strong>샤프트</strong>: 합금강 + 크롬 도금</li>
+                                <li><strong>베어링</strong>: 세라믹 또는 카본 베어링</li>
+                                <li><strong>밀봉</strong>: 기계식 밀봉(이중) + PTFE 플레이스</li>
+                            </ul>
+                        </div>
+                        <div class="equipment-features">
+                            <span class="feature-tag">내식성 재료</span>
+                            <span class="feature-tag">화학 저항성</span>
+                            <span class="feature-tag">기계식 밀봉</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 전문가 추천 설계 원칙 -->
+    <section class="design-principles">
+        <div class="container">
+            <h2 class="section-title">전문가 추천 설계 원칙</h2>
+            <p class="section-subtitle">극한 환경 장비 설계를 위한 체계적 접근 프로세스</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h3>환경 조건 규정</h3>
+                        <p><strong>필수 항목</strong></p>
+                        <ul>
+                            <li>작업 온도 범위 (최소/최대 극값)</li>
+                            <li>압력 범위 (정상/피크)</li>
+                            <li>화학 환경 (pH, 염분, 부식성 물질)</li>
+                            <li>기계적 부하 (응력, 진동, 충격)</li>
+                            <li>작업 수명 (시간, 사이클)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h3>재료 선정</h3>
+                        <p><strong>평가 기준</strong></p>
+                        <ul>
+                            <li>극한 온도에서의 인장강도 및 탄성율</li>
+                            <li>부식 저항성 (PREN 지수, 공식 저항)</li>
+                            <li>피로 강도 (S-N 곡선, 저응력 수명)</li>
+                            <li>가공성 및 용접성</li>
+                            <li>경제성 및 가용성</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h3>구조 설계</h3>
+                        <p><strong>주요 고려사항</strong></p>
+                        <ul>
+                            <li>응력 집중 최소화 (원형 코너, 점진적 단면 변화)</li>
+                            <li>열응력 제어 (팽창 여유, 유연한 접합)</li>
+                            <li>피로 수명 마진 (안전계수 ≥ 2.5)</li>
+                            <li>조립/분해 용이성</li>
+                            <li>유지보수 접근성</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <h3>열 해석</h3>
+                        <p><strong>검증 항목</strong></p>
+                        <ul>
+                            <li>정상상태 온도 분포</li>
+                            <li>과도 열응력 (기동/정지 시)</li>
+                            <li>국부 고온 영역 확인</li>
+                            <li>열팽창 불일치 응력</li>
+                            <li>방열 특성 및 냉각 효율</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">5</div>
+                    <div class="timeline-content">
+                        <h3>피로 해석</h3>
+                        <p><strong>분석 범위</strong></p>
+                        <ul>
+                            <li>S-N 곡선 기반 고사이클 피로</li>
+                            <li>온도 영향 인자 (온도별 S-N 곡선)</li>
+                            <li>응력 집중 인자 (Kt, Kf)</li>
+                            <li>표면 거칠기 영향</li>
+                            <li>누적 피로 손상 (Miner 규칙)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">6</div>
+                    <div class="timeline-content">
+                        <h3>밀봉 설계</h3>
+                        <p><strong>밀봉 시스템 선정</strong></p>
+                        <ul>
+                            <li>정적 밀봉 (O-ring, 가스킷)</li>
+                            <li>동적 밀봉 (기계식, 스핀들 밀봉)</li>
+                            <li>극한 환경 탄성체 (Viton, PTFE, FFKM)</li>
+                            <li>이중/삼중 밀봉 시스템</li>
+                            <li>극한 온도 보정</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">7</div>
+                    <div class="timeline-content">
+                        <h3>유지보수 계획</h3>
+                        <p><strong>운영 전략</strong></p>
+                        <ul>
+                            <li>정기 점검 주기 (100-1000시간)</li>
+                            <li>부품 교체 리스트 (소모품 관리)</li>
+                            <li>상태 모니터링 기술 (진동, 온도, 음향 방출)</li>
+                            <li>예방적 유지보수 일정</li>
+                            <li>응급 수리 매뉴얼</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 통계 대시보드 -->
+    <section class="statistics">
+        <div class="container">
+            <h2 class="section-title">데이터베이스 통계</h2>
+            <p class="section-subtitle">극한 환경 기계공학 아카이브 현황</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <h3>수록 사례 수</h3>
+                    <div class="stat-number" data-target="2840">0</div>
+                    <p class="stat-label">건</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">⚙️</div>
+                    <h3>등록 장비 수</h3>
+                    <div class="stat-number" data-target="156">0</div>
+                    <p class="stat-label">종류</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🧪</div>
+                    <h3>재료 데이터</h3>
+                    <div class="stat-number" data-target="485">0</div>
+                    <p class="stat-label">개</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📈</div>
+                    <h3>분석 보고서</h3>
+                    <div class="stat-number" data-target="1203">0</div>
+                    <p class="stat-label">개</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 문의하기 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">전문가 문의</h2>
+            <p class="section-subtitle">극한 환경 설계 관련 기술 상담 및 자료 신청</p>
+            
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">이름 *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">이메일 *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="organization">소속기관</label>
+                        <input type="text" id="organization" name="organization">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">상담 주제</label>
+                        <select id="subject" name="subject">
+                            <option>선택하세요</option>
+                            <option>극한 환경 설계 자문</option>
+                            <option>재료 선정 상담</option>
+                            <option>윤활 및 밀봉 기술</option>
+                            <option>실패 원인 분석</option>
+                            <option>기술 자료 신청</option>
+                            <option>기타</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">상담 내용 *</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <label for="agree">개인정보 처리에 동의합니다</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">문의 전송</button>
+                </form>
+
+                <div class="contact-info">
+                    <h3>연락처 정보</h3>
+                    <p>
+                        <strong>이메일:</strong> info@extreme-mech-db.kr<br>
+                        <strong>전화:</strong> +82-2-XXXX-XXXX<br>
+                        <strong>주소:</strong> 서울시 강남구 엔지니어링센터
+                    </p>
+                    <h3>운영 시간</h3>
+                    <p>
+                        월-금: 09:00 - 18:00<br>
+                        점심: 12:00 - 13:00<br>
+                        토일 및 공휴일 휴무
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back To Top 버튼 -->
+    <button id="backToTop" class="back-to-top" onclick="scrollToTop()">↑</button>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 극한 환경 기계공학 데이터베이스. All Rights Reserved.</p>
+            <p>이 플랫폼은 엔지니어, 연구원, 학생을 위한 전문 기술 아카이브입니다.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
